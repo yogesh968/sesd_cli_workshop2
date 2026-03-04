@@ -100,4 +100,5 @@ node dist/cli.js base64 decode "aGVsbG8gd29ybGQ="
 - **Encapsulation** — `CLI` class manages program and commands privately
 - **Polymorphism** — `registerAll()` calls `register()` on each command uniformly
 - **Object Creation** — Every command is instantiated as an object
-# Minor formatting
+## License
+MIT License. Created by Yogesh.
